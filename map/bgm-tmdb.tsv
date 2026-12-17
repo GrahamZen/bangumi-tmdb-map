@@ -837,7 +837,7 @@
 3484	movie/46304	/8JKc1ZJTMcSprhYtUD2IegsX77L.jpg	movie/46304	auto		o=ja ja=- zh=- en=/3XqiIGrybdzCVa5xvxPOPAX6xde.png:5.503	6784	tw=Fate/stay night 無限劍製
 3485	movie/50716	/44Yvr2TrEVPSZVzCpyKA5IlHacH.jpg	movie/50716	auto		o=ja ja=- zh=- en=-	6075	tw=魔法少女奈葉 The MOVIE 1st
 3489	tv/31682	/2bGHf3soBQUQebHv6tJpEGor8mF.jpg	tv/31682	auto	S1E1	o=ja ja=- zh=- en=-	4966	tw=魔女獵人
-3495	tv/73108	/lmiXcAdHTKdKyeUjAO5guwZsH8I.jpg	movie/447402	auto		o=ja ja=/iAcuCjUYnLK3ywDCIxDH4vkOqth.png:2.277 zh=- en=/fRiEG7pzN1A61IvMpZK844ecyTI.png:2.042		tw=秋日天空～在夢中～
+3495	tv/73108	/3iyp1VkwRzQW6yfpMIG6KQ4pjjZ.jpg	movie/447402	auto		o=ja ja=/iAcuCjUYnLK3ywDCIxDH4vkOqth.png:2.277 zh=- en=/fRiEG7pzN1A61IvMpZK844ecyTI.png:2.042		tw=秋日天空～在夢中～
 3496	tv/37521	/t9WhpyGsoQXlf7XEol4PtN6ZbwK.jpg	tv/37521	auto	S1E1	o=ja ja=- zh=- en=-	4240	hk=公主請小心
 3498	tv/36287	/qEvOxj5WO0uxhf9XV2D7RjyGNPN.jpg	tv/36287	auto	S1E1	o=ja ja=- zh=- en=-	1645	hk=間奏曲
 3499	movie/16402	/z7nc41k7XyfGa2zhOOlfyXeMX4s.jpg	movie/16402	auto		o=ja ja=- zh=- en=-	537	tw=機動警察劇場版Ⅲ - 13號廢棄物|hk=機動警察劇場版Ⅲ - 13 號廢棄物
@@ -1100,7 +1100,7 @@
 5017	tv/116852	/6U18pATrk5MEJaJmzNyVb8UvLyq.jpg	tv/116852	auto	S1E1	o=ja ja=- zh=- en=/vJO2NkSHOVH69xx3CSF05bSZSuZ.png:2.295		tw=辉之季节 True Stories
 5087	movie/39544	/sg7sdl2BwsVY0CNNDrfdK2r0C65.jpg	movie/39544	auto		o=ja ja=- zh=- en=-	6299	tw=棄寶之島：遙與魔法鏡
 5109	tv/22634	/5bOYtdiBKBnrbfPTwZaAEJOfDmW.jpg	tv/22634/season/0	auto	1:S0E1 2:S0E6 3:S0E14 4:S0E16 5-7:S0E18 8:S0E25 9:S0E30 10:S0E32 11:S0E34 12:S0E36 13-15:S0E38	o=ja ja=/4vXrMwH9kQQjlHjYX07eF0At4DX.png:3.707 zh=/jfGlnEAlYsGPVUFBruDzeHx7kE.png:3.361 en=/JxSw2FqofsN4rWbTYNsIum3Kxk.png:2.558		tw=灼眼的夏娜
-5118	movie/149	/fK40VGYIm7hmKrLJ26fgPQU0qRG.jpg	movie/149	auto		o=ja ja=- zh=/tTFt2VOpz2CJaNv95G5KANrJ2Bt.png:2.037 en=/AbcUfIbGRwrlPqdmTSi2WzArjQh.png:1.716	28	tw=阿基拉
+5118	movie/149	/fK40VGYIm7hmKrLJ26fgPQU0qRG.jpg	movie/149	auto		o=ja ja=- zh=/tTFt2VOpz2CJaNv95G5KANrJ2Bt.png:2.037 en=/7AXu8WBqPJY9CqAk5o2EutLZA59.png:2.046	28	tw=阿基拉
 5120	movie/972868	/ncDTgOmdxWUgK02VGf6umgaCiQx.jpg		auto		o=ja ja=- zh=- en=-	7318	
 5229	movie/87073	/rNHVkKwZtoxZg7nHoG7dPtWxULT.jpg	movie/87073	auto		o=ja ja=/hJhkevQs5TjHxERwfNhpEVT15p4.png:1.338 zh=- en=-	2912	tw=洛克人EXE：洛克人光影戰記|hk=網絡英雄洛克人：洛克人光影戰記
 5232	movie/87073	/rNHVkKwZtoxZg7nHoG7dPtWxULT.jpg		auto		o=ja ja=/hJhkevQs5TjHxERwfNhpEVT15p4.png:1.338 zh=- en=-	2664	tw=洛克人EXE：洛克人光影戰記|hk=網絡英雄洛克人：洛克人光影戰記
@@ -1291,7 +1291,7 @@
 7707	movie/357786	/tDM4UAaHxMrvODGIUj9ZixmyVmw.jpg	movie/357786	auto		o=ja ja=- zh=- en=/kW3ch9qaGMxbzrKJHBo4vxLORNt.png:2.842	8357	tw=傷物語〈Ⅰ鐵血篇〉
 7747	movie/22809	/5XsDFwU9ANjOQoIrNDyoJK4sICg.jpg	movie/22809	auto		o=cn ja=- zh=/xTEVjViHy2g2eLyJsXDeOpEca2C.png:1.876 en=/z4bnrqLVdqtHutm6Bd0JYXzl7nw.png:3.297 cn=-		tw=風雲決
 7777	tv/387	/f3f5OzzYd8m3zN47DAjKs0sbx00.jpg	tv/387	auto	1:S1E1 2:S1E4 3:S1E6 4:S1E8 5:S1E10 6:S1E12 7:S1E14 8:S1E16 9:S1E18 10:S1E20 11:S1E22 12:S1E24 13:S1E26 14:S1E28 15:S1E30 16:S1E32 17:S1E34 18:S1E36 19:S1E38	o=en ja=/3r8Dh8E2QLRfNyj25LfjBu2W3b4.png:1.626 zh=/wqY2HTv5dOPf8maqO09MkBRnN6E.png:1.598 en=/imM7dqtVl070IIKyOqzOHmHFXqq.png:1.887		tw=海綿寶寶
-7783	tv/73108	/lmiXcAdHTKdKyeUjAO5guwZsH8I.jpg	tv/73108	auto	S1E1	o=ja ja=/iAcuCjUYnLK3ywDCIxDH4vkOqth.png:2.277 zh=- en=/fRiEG7pzN1A61IvMpZK844ecyTI.png:2.042		tw=秋日天空～在夢中～
+7783	tv/73108	/3iyp1VkwRzQW6yfpMIG6KQ4pjjZ.jpg	tv/73108	auto	S1E1	o=ja ja=/iAcuCjUYnLK3ywDCIxDH4vkOqth.png:2.277 zh=- en=/fRiEG7pzN1A61IvMpZK844ecyTI.png:2.042		tw=秋日天空～在夢中～
 7806	tv/95919	/uGhx0YG58m60QDkTiecjqUujDOC.jpg	tv/95919	auto	S1E1	o=ja ja=/juJ9NS8M5gh0LieQ4rw2nYWNzDH.png:2.831 zh=- en=-	2443	hk=心動的日子
 7835	tv/77504	/xpb9aZPiyCTI1O3XVtHSytErC1G.jpg	tv/77504	auto	2-3:S1E1	o=ja ja=- zh=- en=-		tw=機械女僕
 7842	tv/35447	/JPuk8H588WIUragF1EQNPVQRcG.jpg	tv/35447	auto	S1E1 SP1:S0E1 SP2:S0E1	o=ja ja=/bM8rEfbjHHbVzHvQCFRo7bHsVdn.png:1.3 zh=- en=/fij8j7jJDtZ7jcZ6kTO1Y8eQ4lA.png:1.48	7486	tw=侵略！花枝娘
@@ -2211,7 +2211,7 @@
 21233	tv/35790	/w6a3S1E5p3UfFcP3jkieXlAY5mz.jpg	tv/35790/season/0	auto		o=ja ja=/8SnXWY5zDi2kNbwN3KfDuhiLZ7N.png:4.37 zh=/4wd7BsuwanxsAEAD5nSfPLJVxlm.png:3.748 en=/vT6BkbZBtsBzlAV9i9Qm5lLPmgF.png:4.17		tw=庫洛魔法使|hk=百變小櫻MAGIC咭
 21335	tv/73361	/vMw6qMZkFgJl0hNqmFj78yr4gZr.jpg	tv/73361	auto	1-4:S1E1	o=ja ja=- zh=- en=-		tw=夢想夏鄉 -A Summer Day's Dream-
 21580	tv/60732	/eH2E2Lq6vy0oVMDOR2IdpnRP9kK.jpg	tv/60732	auto	S1E1 SP1-6:S0E1	o=ja ja=/18gmkQznDru1Pc2zwo1iBWWCKJY.png:2.69 zh=- en=/tLCvHoDlUSzCdOGp1a91Kk5gv87.png:2.847	8265	tw=魔劍姬！
-21713	tv/34789	/krZndSTFRN8MytcGP66Y2DZHBGb.jpg	tv/34789	auto	S1E1	o=ja ja=- zh=- en=-	133	hk=馭龍少年
+21713	tv/34789	/krZndSTFRN8MytcGP66Y2DZHBGb.jpg	tv/34789	auto	S1E1	o=ja ja=- zh=- en=-	133	tw=DRAGON DRIVE 龍騎士|hk=馭龍少年
 21715	tv/138634	/en3IpcTcx7CNhwuikvZAVdGoHEp.jpg	tv/138634	auto	S1E1	o=ja ja=- zh=- en=-		hk=夢幻戰隊
 21743	movie/118301	/g08t3r6oesgg2Js0bQgWY4ZnHY1.jpg	movie/118301	auto		o=ja ja=- zh=- en=-	7703	hk=劇場版 閃電十一人 最強軍團王牙來襲
 21898	movie/227268	/xsjK7leRSbsm4KUQxZxf7VtYfNq.jpg	movie/227268	auto		o=ja ja=- zh=- en=-	8569	tw=一騎當千 集鍔鬥士血風錄
@@ -5496,7 +5496,7 @@
 82821	movie/500540	/jgwonLfVpAwcD4CyU1btNyK0zHY.jpg		auto		o=ja ja=- zh=- en=-	6687	hk=地球物語
 82896	tv/61755	/b4nrBmsf1Kc8KCJVe9BwSD8hVOL.jpg	tv/61755/season/0	auto	S0E1	o=ja ja=/6kYBzUiWPCleOo2sXjT5SrZ7Zbq.png:1.51 zh=- en=/cIKxW1UdouvVI9prr07ho7DFV3h.png:3.12		tw=我不受歡迎，怎麼想都是你們的錯！
 82900	tv/117012	/rAaSeGLqLTjaUn7oGCVqfQBTX4p.jpg	tv/117012	auto	S1E1	o=ja ja=- zh=- en=/rcuN2n9smdlg4f079p8jn4PXEDS.png:1.936		hk=鬥神傳
-82994	tv/103336	/9sPoi9saPFYNIriUZNqGjgP1Q6B.jpg	tv/103336	auto		o=ja ja=- zh=- en=-		
+82994	tv/103336	/zVTFVlb6IzDWfj8PJLvfRo1Z8Ar.jpg	tv/103336	auto		o=ja ja=- zh=- en=-		
 82996	tv/45152	/sqRiEavLWjHNz0nIbHACgLnj16.jpg	tv/45152	auto	S1E1	o=ja ja=- zh=- en=-	2728	hk=恐龍冒險記
 82999	tv/203860	/nYdmRTeNRHxkV5dxT5sakFohRU4.jpg	tv/203860	auto	1:S1E1	o=ja ja=- zh=- en=-	4053	hk=少年桑塔的大冒險
 83000	movie/326908	/xCoSI8chwcLFDXbR42bAsGUbUXk.jpg		auto		o=ja ja=- zh=/1MaeAiShWtbUJauA0bGdb0p5JQf.png:4 en=-		hk=哆啦 A 夢族：怪盜哆啦邦謎樣的挑戰書
@@ -6971,7 +6971,7 @@
 113083	movie/9948	/nVzDa6bmHYovpcr0hm7UF41ajjq.jpg	movie/9948	auto		o=en ja=- zh=/dtruPtjaZzU7kNPbfIkUElbHGzC.png:2.35 en=/ft1xgRMBsVxFgwa2pwxwH6BscXo.png:2.745		tw=狐狸與獵狗2：終生的朋友|hk=狐狸與獵犬 2
 113084	movie/16119	/3mmV3DuOpqc0eTUcrlFGoVl1p9T.jpg	movie/16119	auto		o=en ja=- zh=/sebpZ0zdTnNSql8NeOggiP4iyuj.png:2.315 en=/sspcaAnTwFnTCX7f1ygq55ZyJeN.png:2.81		tw=仙履奇緣3：時間魔法|hk=仙履奇緣 3：魔法逆轉
 113085	movie/15171	/jyO7LscqXmxOjQpkYYBRImwD300.jpg	movie/15171	auto		o=en ja=- zh=- en=/eFTlpcF6M7nBBSTnzSDH1IcSxLF.png:2.395		hk=夏洛的網
-113086	movie/3179	/myc2N1GjIKLTjSbIzmI0KEXdaPB.jpg	movie/3179	auto		o=en ja=- zh=- en=/qX17xLGKvUS28OHqY63WlSFpNNd.png:1.302		hk=癟四與大頭蛋
+113086	movie/3179	/pyjuxptRjVRbz6MYKDQH0wphVmY.jpg	movie/3179	auto		o=en ja=- zh=- en=/qX17xLGKvUS28OHqY63WlSFpNNd.png:1.302		hk=癟四與大頭蛋
 113087	movie/11827	/obApq0Prmf740t0b3QoxoSxjYW1.jpg	movie/11827	auto		o=en ja=- zh=- en=/1XroOWkw54PL2GIV2Rl2RN0zUMH.png:2.081		hk=宇宙奇趣錄
 113088	movie/9929	/ort14Ott2BvpfmTuhsMUVnSEsWd.jpg	movie/9929	auto		o=fr ja=- zh=- en=/bcPG6UrW6BmIPlQVuzHljEAwnqD.png:2.587 fr=/kdM01geUlMuJOcI0SNjfGFbF4w5.png:1.786		hk=高盧勇士之女王任務
 113089	movie/14919	/cMUuAgVsMWOCawXonZ4D1dSMd6h.jpg	movie/14919	auto		o=en ja=/mM7r6MaXmVN6Vn9ovu3Fpn7JRik.png:3.746 zh=- en=/1MjJhC7UvO9C9FfFcufuKbnKeLb.png:2.679		tw=蝙蝠俠：鬼影之戰
@@ -10460,7 +10460,7 @@
 207440	movie/427409	/eFLtoBDYhXfd0LAbLoFsLVcOs7o.jpg	movie/427409	auto		o=en ja=- zh=- en=-		hk=線條人生
 207441	movie/402536	/ybjGD7VNDayMD3xC7ie6akwL5Kv.jpg	movie/402536	auto		o=fr ja=- zh=- en=/k6pw42tfgFRxONHRBzAjEBSC9lk.png:1.657 fr=-		hk=頭消失了
 207442	movie/394996	/zII8EOfgxS3Suta3PbM5m1L147j.jpg	movie/394996	auto		o=fr ja=- zh=- en=- fr=-		
-207460	movie/256661	/eHRqup4Gm5nK0ab2B8aPLEqp10f.jpg		auto		o=fr ja=- zh=- en=- fr=-		hk=卡巴先生夫人劇院
+207460	movie/256661	/7t2EEhawAkrIszYWhjG75BNPoZR.jpg		auto		o=fr ja=- zh=- en=- fr=-		hk=卡巴先生夫人劇院
 207461	movie/618851	/1y4sTs4pAbilS9eyx8OZV4E66Qa.jpg	movie/618851	auto		o=ja ja=/fNzXyeyg3ktdD2H3BC0au3WQxSD.png:1.688 zh=/yFXriN9E1bMv7l7ZP9PcKSE6qz3.png:4.725 en=/wlLI2h5VnEhLr6sACxg2DeyrorE.png:5.192	12754	tw=劇場版美少女戰士Eternal 前篇|hk=劇場版 美少女戰士 Eternal 前篇
 207491	tv/65929	/f7nWK7iPKLJzQXt8D7C1w9fgUs6.jpg	tv/65929	auto	S2E51	o=ja ja=/etOQDN7h4h3ytE6fYCDyXQzLKCH.png:1.672 zh=- en=-		tw=Aikatsu! 偶像學園！STARS
 207557	tv/25408	/yGq0cawKci9MuVTI6rjXj66dWc1.jpg	tv/25408	auto	S1E1	o=ja ja=/dDqHw2eCfvhtXPdgcch3x904tUu.png:1.56 zh=- en=-	1058	hk=零式賽車 獵鷹傳説
@@ -14187,7 +14187,7 @@
 312298	tv/206484	/jWPuVVKHC9yCJByPMCxccRmHsMb.jpg	tv/206484	auto	1-23:S1E1 25:S1E26 26:S0E1	o=zh ja=- zh=/7HckpEBMSQYhzvfpkc04w3y59NH.png:1.721 en=-		tw=誅仙
 312299	tv/243327	/oHodJ2vxaCwaZgTD9ZqXgt93f6L.jpg	tv/243327	auto	S1E1	o=zh ja=- zh=/3SwGqk8nCp3or9bfwFkW2NEjGv6.png:2.146 en=/qPImzVaWsEyxLtdTFALfMfzKdnd.png:3.008		hk=王者榮耀：榮耀之章
 312302	tv/211437	/kIMXGgkG3VlVH6Hcy2MPHxpZcug.jpg	tv/211437	auto	1:S1E1 2:S1E1 3-12:S1E1	o=zh ja=- zh=/qrALpISe1Xn772tmS12tLacfbbz.png:2.814 en=/bfq75z1HERQwEIJ6JsEPM1WW6KO.png:2.743		hk=甜美的咬痕
-312309	tv/297921	/d0OjEdfJZ0BHcVuAA1bBtUu20yn.jpg	tv/89614	auto		o=zh ja=- zh=/55TMd7sty7WIzptI1rYiHRfvXO3.png:2.247 en=-		tw=雪中悍刀行
+312309	tv/297921	/ff6E2p65UmIhtFMTErJELf8ThOx.jpg	tv/89614	auto		o=zh ja=- zh=/3RJwSyc9Mqmf2UlS44KGMyMFrdn.png:2.249 en=-		tw=雪中悍刀行
 312310	tv/67063	/tRQMZPYWQTOygIeGZ7rmmQaeq1z.jpg	tv/67063	auto	S4E1	o=zh ja=- zh=/kiwk65X6qXRSuTFi13XSamKSNoT.png:1.093 en=/jKuWHJM1H0cJ2whFCfLgdt6Y7q1.png:1.227		tw=一人之下
 312311	tv/205880	/sDXE0PwO5mhzw9GqZmaIVoTn68f.jpg	tv/205880	auto	1-2:S1E1 3-4:S1E2 5-15:S1E5	o=zh ja=- zh=- en=-		hk=幻夢山海謠
 312314	tv/106402	/25EAa0PB8XAtoKv3ovLML7pOzyV.jpg	tv/106402	auto	13-14:S1E13 15:S1E14 16-24:S1E16	o=zh ja=/4hajcTLkQuCJB0Za7P0o8bi9Eo0.png:1.494 zh=/rEvj10HWj9rybxyzYxPGkJu0h8i.png:1.497 en=-	15939	tw=萬聖街
@@ -16213,7 +16213,7 @@
 382901	tv/1863	/enk5b5SD11dx8qYurkEILIkAlEl.jpg	tv/1863	auto	S1E1	o=en ja=- zh=- en=/1488H8XNagybc5XdUhk1GrJeH0M.png:2.314		hk=唐老鴨新傳
 382923	movie/62405	/8xFUnNO1FDbstbeBGWieInVYGSo.jpg	movie/62405	auto		o=en ja=- zh=- en=/manm1mJrtq3VK7XjbXlM5gbszho.png:5.473		hk=堂·唐納德
 382935	tv/204833	/zO1dI6ZW1KRIsi4gmwkhXRQWLOU.jpg	tv/204833	auto	S1E1	o=ja ja=- zh=- en=-		hk=漫畫開始的故事
-382974	movie/55359	/yOicUAEoFwNtn3Bu7vRNdf39MPr.jpg	movie/55359	auto		o=en ja=- zh=- en=/cwJhnJRK8RdMrCYedmvcIsLpXEV.png:1.034		hk=唐老鴨的困境
+382974	movie/55359	/hvxHUP3LBc6X2UPucOwTMrDFdKf.jpg	movie/55359	auto		o=en ja=- zh=- en=/cwJhnJRK8RdMrCYedmvcIsLpXEV.png:1.034		hk=唐老鴨的困境
 382981	movie/1448277	/fopclFz6RiL0Pj4qTvwTcbBgUPm.jpg	movie/1448277	auto		o=ja ja=- zh=- en=-	9063	
 382994	movie/69108	/e21X0kFoqM0uTBwm7rdumoby5mX.jpg	movie/69108	auto		o=en ja=- zh=- en=/eqJchvBEqtpSBeKksWtqiy4SPcu.png:1.354		hk=極地捕手
 383135	movie/795194	/tUYJUcNYvJhcoGoOUzdOnNvJhqt.jpg		auto		o=ja ja=- zh=- en=-		
@@ -16462,7 +16462,7 @@
 392973	tv/207564	/iA6yYtTPPyyxH883WTYYrB3z0fv.jpg	tv/207564	auto	S1E1	o=ja ja=/a6AW0ONeJ3rrH6TtcOMs6XHK5lT.png:1.834 zh=- en=/4GdzRT0ds3QPs5fSUDVEg9z5C96.png:1.495	17557	tw=轉生成自動販賣機的我今天也在迷宮徘徊
 393010	tv/117061	/aqETSDXdeYqcD1PPd2WBfeWtoct.jpg	tv/117061	auto	S2E1	o=ja ja=/dMDCnhh0RNEchb69EjaMwtwFmMA.png:3.425 zh=/nnB2JxgKOv9gFvHQX7FlYap7dta.png:1.826 en=/xW9w2SwltKRfMHEfbor60RUQabj.png:1.289	17527	tw=偵探已經，死了。
 393037	tv/206629	/4VobhteGHVBfW5tDF1ZL4gymssz.jpg	tv/206629	auto	S1E1	o=ja ja=/1mdXeqjwEjMm99JBHENupX38QNe.png:3.503 zh=- en=/noGvikxvhsBJyvyJaGG3ff0EcKT.png:4.478	17529	tw=義妹生活
-393038	tv/206630	/xljpEwFQF6Rl1rU1w7SEs1pk3YE.jpg	tv/206630	auto	S1E1 ED1:S1E3 OP1:S1E2	o=ja ja=/lL5hHpdlqemKRxQATQJYhO1bzWV.png:2.192 zh=/cvXGlbji5iKgJvueHo6bygDsZg3.png:2.074 en=/wtdVpvYlnwARmdJesDEk88IQh8M.png:5.556	17530	tw=佐佐木與文鳥小嗶
+393038	tv/206630	/xljpEwFQF6Rl1rU1w7SEs1pk3YE.jpg	tv/206630	auto	S1E1 ED1:S1E3 OP1:S1E2	o=ja ja=/cf6oL7My5xnrc9Hm7pNuaMhroLn.png:5.394 zh=/cvXGlbji5iKgJvueHo6bygDsZg3.png:2.074 en=/wtdVpvYlnwARmdJesDEk88IQh8M.png:5.556	17530	tw=佐佐木與文鳥小嗶
 393217	tv/206748	/6rVO9Vkxw1IVudmrcqxfsBLwkAE.jpg	tv/206748	auto	S1E1	o=ja ja=/aZboBBJirql3K9zVI1qRE5QnYZg.png:2.813 zh=- en=/uzLXFJRPym1OjrvM8y51ZrwLBbg.png:2.817	17523	tw=為了養老，我要在異世界存8萬枚金幣|hk=為了養老，我要在異世界存 8 萬枚金幣
 393238	tv/213402	/47cdJm6WGJqCsdE6QvPh6fLKwuo.jpg	tv/213402	auto	S1E1	o=ja ja=/hU0NxXB988JYbKWVoHNL22FSri5.png:3.214 zh=/rksISXn93x8hr4pemRMzuqSsgQQ.png:3.976 en=/tT9mSFA0hmjzmCM3vMWgrlaJxH5.png:2.739	17689	tw=擁有超常技能的異世界流浪美食家
 393446	tv/105472	/5H5hxFtQ088YdqwonoznmopHnO9.jpg	tv/105472/season/0	auto		o=ja ja=/bL2wd35r5KDSkgpXnXHo3cvIJ0U.png:0.604 zh=- en=-		hk=22/7 計算中
@@ -18181,7 +18181,7 @@
 456303	tv/320598	/hBp05yx8KKviyHZS5XpJnMsupkb.jpg	tv/320598	auto	S1E1 ED1:S1E1 OP1:S1E1	o=zh ja=- zh=/p9DGAJb2LhS2PI1CYaUZA2IcstR.png:1.945 en=-		tw=開拍啦！怪獸大電影
 456329	movie/193154	/mIyfhVoP0YZvuMEGQckC1WEdQ4i.jpg	movie/193154	auto		o=ru ja=- zh=- en=- ru=-		hk=外星奇遇
 456336	tv/84737	/jzeavatG8IStoIOk0UfPy1UTTfR.jpg	tv/84737	auto	S2E1	o=zh ja=- zh=/4CgOkh7xercnO37jbu55izxrRKR.png:1.443 en=/3IDpuaF9Vx3U86cVACspyee5lVT.png:3.888		tw=通靈妃
-456404	tv/338725	/1Q9UxhPZUFRyO0QC2pzXvRPnF3X.jpg	tv/338725	auto	1-12:S1E1			
+456404	tv/338725	/1Q9UxhPZUFRyO0QC2pzXvRPnF3X.jpg	tv/338725	auto	1-12:S1E1	o=fr ja=- zh=- en=- fr=-		
 456414	movie/1150537	/8NehCFFw73x5hsZWhS4Xl7GBdxs.jpg	movie/1150537	auto		o=en ja=- zh=- en=/9r9B6g70thsn9yxpTPlWHDJEJEN.png:2.408		tw=正義聯盟與RWBY：超級英雄與獵人 (下)|hk=正義聯盟與 RWBY：超級英雄與獵人 (下)
 456582	tv/127372	/4udjjH52TQEEiTZpw0FSZwvhK69.jpg	tv/127372	auto	S1E1	o=en ja=/P4C1K64QkKWLw3PUSbToHEAOka.png:4.883 zh=/5tyFRaXz9AvXRCPzJXKjKBWeVwC.png:8.025 en=/h4At9d4vTUHjSTSPbDhZBAI5Tun.png:5.675		tw=雷射戰鷹隊長：血龍 Remix
 456599	tv/238280	/bMAxtdJ4BWYCkL0vh6yYgAkky1h.jpg		auto		o=ja ja=- zh=- en=-		
@@ -19083,7 +19083,7 @@
 486422	tv/63266	/rBByXEXA1VQ8BIj7MQka1tf3hdJ.jpg	tv/63266	auto	1-3:S1E1	o=en ja=- zh=- en=-		
 486423	movie/1441575	/c05cAOc571slELwc5zVksPTimZu.jpg		auto		o=ja ja=- zh=- en=-		
 486451	movie/1207417	/spIOuHlH99mHuktnQHWaAAu9b5J.jpg	movie/1207417	auto		o=en ja=- zh=/gdLd1rcP1TLUkV5ZIrNZeZawhlS.png:2.959 en=/cK9cupC07irSL1alFj6xf5JboGl.png:4.261		hk=小黃人番外篇：月球之上
-486456	tv/206630	/xljpEwFQF6Rl1rU1w7SEs1pk3YE.jpg	tv/206630	auto	1-11:S2E1 ED1:S2E1 OP1:S2E1	o=ja ja=/lL5hHpdlqemKRxQATQJYhO1bzWV.png:2.192 zh=/cvXGlbji5iKgJvueHo6bygDsZg3.png:2.074 en=/wtdVpvYlnwARmdJesDEk88IQh8M.png:5.556	18563	tw=佐佐木與文鳥小嗶
+486456	tv/206630	/xljpEwFQF6Rl1rU1w7SEs1pk3YE.jpg	tv/206630	auto	1-11:S2E1 ED1:S2E1 OP1:S2E1	o=ja ja=/cf6oL7My5xnrc9Hm7pNuaMhroLn.png:5.394 zh=/cvXGlbji5iKgJvueHo6bygDsZg3.png:2.074 en=/wtdVpvYlnwARmdJesDEk88IQh8M.png:5.556	18563	tw=佐佐木與文鳥小嗶
 486477	tv/108906	/enkRDzgrYROAqlI4CbdT0VMZJdq.jpg	tv/108906	auto		o=ja ja=/ikb9Qm3MjgEsqCfpQBbeENK0eNb.png:1.485 zh=- en=-	18553	tw=星光少女 極光之夢
 486571	movie/1266536	/1NFcd4n4TdodbEGaC0zZiDt7IiJ.jpg	movie/1266536	auto		o=ja ja=/pE0PVUo7XbqI2tRsgueXBtDdYdb.png:3.346 zh=- en=-	18564	hk=劇場版草莓王子 起始的物語～Strawberry School Festival! ! ! ～
 486676	tv/236385	/8JT2teOpP9Q8BD9R1sQKnZWG8Kb.jpg	tv/236385	auto	S2E1	o=ja ja=/mEDOi7SPwoOOlBvQ07yCn2FnNZM.png:2.95 zh=/4TVjxMS78wOVo8jo8zNGEN4a6Y6.png:3.644 en=/cdDKvMPTWXpZ42jIoaU979oKHau.png:4.19	18227	tw=T·P 時光特警|hk=時光巡邏隊
@@ -19550,7 +19550,7 @@
 504518	tv/99777	/ax7mbfDqjRJnb4q36fcInZrCA9R.jpg	tv/99777	auto	S1E1	o=en ja=- zh=- en=/5gl6rrawOhwZpQvszADDpL0J6bE.png:2.324		
 504524	tv/259544	/vdMoQCiHQNtrbjp7SmFGG2i76g0.jpg	tv/259544	auto	S1E1	o=ja ja=/69PeEZvcHUTnSHKWeMas7oTOThG.png:2.104 zh=/9nbyjyGxDvu861fSGHZvrtToIwf.png:1.602 en=/kRoHivwHsFiYGlfkjeOIx1VoJns.png:2.685	18767	tw=靈異教師神眉|hk=地獄老師
 504529	tv/66562	/wuhvEfQpyPC82NdGqGutWsHPDlO.jpg		auto		o=ja ja=/nvDcN1ZbxfgiHYJGjbVN7nSLQxj.png:2.357 zh=- en=/xAyKQAb4O1iDsAp9NvbG93T7cdA.png:1.761		tw=妖怪手錶
-504547	tv/259844	/r0rFbNu2y379NH6Or4dARJOOfwt.jpg	tv/259844	auto	1-210:S1E1	o=zh ja=- zh=/rG89iMuaOPcbxUsoJrcjglTsv99.png:1.764 en=/8FbSGwZfwRghs4IMqpkfv8rYFwI.png:3		tw=靈武大陸
+504547	tv/259844	/5xE4GyEF6sIb08lJLq0a8LibfKu.jpg	tv/259844	auto	1-210:S1E1	o=zh ja=- zh=/rG89iMuaOPcbxUsoJrcjglTsv99.png:1.764 en=/8FbSGwZfwRghs4IMqpkfv8rYFwI.png:3		tw=靈武大陸
 504549	movie/393393	/oA97wTgVP5FRaGq89HkxZaYy2XP.jpg	movie/393393	auto		o=hu ja=- zh=- en=- hu=-		
 504550	movie/793195	/mAGKilGybVShaA6miQ0rVerbNQ2.jpg		auto		o=sh ja=- zh=- en=- sh=-		
 504551	movie/893681	/d5yuXk08k4KsN3cKfmE90trQxwT.jpg	movie/893681	auto		o=en ja=- zh=- en=-		
@@ -20082,7 +20082,7 @@
 524486	tv/91801	/d8bAI2EDM7L2q94wDZfjb82KRoh.jpg	tv/91801	auto	1-23:S4E1	o=ja ja=/o2rDWy5M4Q2RFEyqdKJm9pjK6ri.png:1.921 zh=/yigX8FrvOm5U8h0Kzwj2FXPcvnv.png:1.5 en=/lLTmuVREXrM4AQbpYeLvpHmXhok.png:2.806	18995	tw=入間同學入魔了
 524542	movie/634672	/jjZx5rUm5aEWcMAWWS9mVFOGDHU.jpg	movie/634672	auto		o=fr ja=- zh=- en=- fr=-		
 524593	tv/286434	/fHaqmhk74upqcM6BnRwSXeIrLoV.jpg	tv/286434	auto	S1E1	o=ja ja=/AqqQ7tQknuILDh6MWxzGmNqnywx.png:1.556 zh=/yAc8kPEd9yEua1O54ulmY9XAmuq.png:2.531 en=/vpniEkpRhWyU3ntu4z0Yb9bNvp3.png:1.95	18996	tw=醜男真戰士
-524643	tv/73108	/lmiXcAdHTKdKyeUjAO5guwZsH8I.jpg	tv/73108	auto		o=ja ja=/iAcuCjUYnLK3ywDCIxDH4vkOqth.png:2.277 zh=- en=/fRiEG7pzN1A61IvMpZK844ecyTI.png:2.042		tw=秋日天空～在夢中～
+524643	tv/73108	/3iyp1VkwRzQW6yfpMIG6KQ4pjjZ.jpg	tv/73108	auto		o=ja ja=/iAcuCjUYnLK3ywDCIxDH4vkOqth.png:2.277 zh=- en=/fRiEG7pzN1A61IvMpZK844ecyTI.png:2.042		tw=秋日天空～在夢中～
 524707	tv/277513	/xMn1Fc4Go36WxZTgx4txH1Lkn3B.jpg	tv/277513	auto	S1E1	o=ja ja=/eZUegiCI0koYe6Z2b1fEpO7h8Wg.png:2.011 zh=- en=/bwwB78UyVTk5W678fPVNFQtexUP.png:1.571	19001	tw=我們不可能成為戀人！絕對不行。（※似乎可行？）|hk=我們不可能成為戀人！絕對不行。
 524750	movie/79443	/yFm1YSF33dvDDb9qPKwgFSAMPgx.jpg	movie/79443	auto		o=en ja=- zh=- en=/5EfLPHypJfzZk6LumLli17HGQCn.png:2.358		tw=藍精靈：聖誕頌歌
 524801	tv/277665	/wu36nyFmJVZOHjV2MNhFMmmA8ja.jpg	tv/277665	auto	S1E1	o=ja ja=/4aFM7aFZZouMHJP5SnoAoQu1D2q.png:4.106 zh=- en=/ybyVOuNLhOgKH98SuZsX6y2QoDq.png:3.546	19002	tw=安妮・雪利|hk=安妮的童話
@@ -20663,7 +20663,7 @@
 545967	tv/336542	/7DmOOnpXjKXO3SaCAT9gE3ayvAz.jpg	tv/336542	auto		o=ja ja=/bje1SODiXn5GvuvvxZhLodgniUM.png:1.066 zh=- en=-		
 545972	tv/309727	/VUSs0WjqCLyLIml0m2L4P0dOTI.jpg	tv/309727	auto	S1E1	o=zh ja=- zh=/gmBrZfr7eukqidGMTnDft68zpdO.png:2.797 en=-		
 545979	tv/122781	/rLUC7hOsXtYCg1DfUIVpnes4VJX.jpg	tv/122781	auto		o=fr ja=/8TuINUe2Al6GBJQoOspdiPNKJ20.png:9.696 zh=/ySA8grPQPOPDyZMNhoUB34qfXoj.png:11.618 en=/n9QM6x9a7S1ovFFSDYOVV0Kpe4V.png:6.18 fr=/vlDcJU2RKoeTvnIrPCudzQl3uGE.png:9.064		tw=阿斯特克斯與奧貝里克斯：首領爭奪戰
-546113	movie/1401701	/kTZXOzByy46RKXa59l9kJGoCaSM.jpg		auto		o=en ja=- zh=- en=-		
+546113	movie/1401701	/rn1IizS7e4If64C3KGxWA2DTDEv.jpg		auto		o=en ja=- zh=- en=-		
 546169	movie/90927	/2FbnzwcMsTHlZBhUvc5GkV8F94V.jpg		auto		o=hu ja=- zh=- en=- hu=-		
 546184	tv/34751	/bWNkARp0zCH0DSqzktJHVX0QOB0.jpg	tv/34751/season/0	auto	S0E1	o=ja ja=- zh=- en=-		tw=鋼鐵天使
 546253	tv/195224	/9jOPqWHd33n41BSXvsw2JMJrt.jpg	tv/195224	auto	S1E1	o=zh ja=- zh=- en=-		hk=茶啊二中叭叭叭
@@ -21382,7 +21382,7 @@
 571060	movie/494404	/gYsVhTcfyRwC8vNOb2AsHa9fwQY.jpg	movie/494404	auto		o=en ja=- zh=- en=-		
 571062	movie/88202	/sAf1faCLakd4MFPXkmBIh8u1X7I.jpg	movie/88202	auto		o=de ja=- zh=- en=- de=-		
 571063	movie/88467	/igwtP9t5PDS3IIr7qfUOvf8nIBM.jpg		auto		o=en ja=- zh=- en=-		
-571064	movie/88172	/h8MAecMI8KjET17B02e21ZONiBK.jpg		auto		o=en ja=- zh=- en=-		
+571064	movie/88172	/l64CQyNdKrzomt9socK40jGxh3k.jpg		auto		o=en ja=- zh=- en=-		
 571065	movie/88185	/olKkesJWEQmfHixc98yR9EZv8ca.jpg	movie/88185	auto		o=en ja=- zh=- en=-		
 571066	tv/306596	/mWI5hJcqud7G4ZizCTkjaU4Lo3a.jpg	tv/306596	auto		o=en ja=- zh=- en=-		
 571068	movie/361672	/l2LM1l9QKBdfNhlXKVScDrJPWP8.jpg		auto		o=en ja=- zh=- en=-		
@@ -21485,7 +21485,7 @@
 576270	movie/263161	/x7QVN3CUzHMwDRJIaEVGLhRLWae.jpg	movie/263161	auto		o=en ja=- zh=- en=-		
 576343	tv/310330	/hDk9c7d49gllwtum5btizBGRbbH.jpg	tv/310330	auto		o=ja ja=/pvdYFglJoii87kmA8sZtI9YSfGg.png:2.15 zh=- en=-	19725	
 576351	tv/297557	/tR8AoRgTCLS0y0iI1Eou8vZylfq.jpg	tv/297557	auto	S1E1	o=ja ja=/8VTaqAVAEhhAX6IYOeCU5Ucpa1U.png:4.969 zh=- en=/xoRGx8NFARxggUvbnawnQY2Njrt.png:4.551	19516	tw=黑貓與魔女的教室
-576533	tv/329098	/h4dOgSBVwDDd5hf8k4EalZVE8uC.jpg	tv/329098	auto		o=ja ja=- zh=- en=-		
+576533	tv/329098	/jnNUKsCLWCOl6QYONyy8zLEOeh9.jpg	tv/329098	auto		o=ja ja=- zh=- en=-		
 576542	movie/1549224	/6nDbcKS1d8LVsTksJ1DxB5rvmpB.jpg		auto		o=ja ja=- zh=- en=-		
 576668	movie/328220	/quZlQgVSV9hOjWDy4NVSKwQ0uYY.jpg	movie/328220	auto		o=de ja=- zh=- en=- de=-		
 576669	movie/1526874	/y92YEUxG8QxqJrGNpOxOQbagaot.jpg	movie/1526874	auto		o=ja ja=/svhXCeiEuOnOqxz32tZ47nQodTt.png:4.68 zh=/sDCFs6fJupRwtXtJL3gtYQAAw41.png:7.042 en=-	19522	tw=綻放的巴黎之星
@@ -21573,7 +21573,7 @@
 579482	movie/852975	/pGLsAMOqQ4FVyppwO9FG9OlTMWa.jpg	movie/852975	auto		o=hi ja=- zh=- en=- hi=-		
 579533	movie/1725074	/fWA2Cvsz9O2RchxeeofUUShQLiM.jpg	movie/1725074	auto		o=ja ja=- zh=- en=-		
 579548	movie/742339	/imnTCGCJm7nYXL6IR1A6S5Kk4ro.jpg		auto		o=ja ja=- zh=- en=-		
-579626	tv/345416	/m2kmzpLsF8KArKrem9v3v2FiNY9.jpg	tv/231491	auto				
+579626	tv/345416	/m2kmzpLsF8KArKrem9v3v2FiNY9.jpg	tv/231491	auto		o=ja ja=- zh=- en=-		
 579701	tv/309867	/AkSxzR4BvNHFuSQD2DuC2HGiUS3.jpg	tv/309867	auto	S1E1	o=ja ja=- zh=- en=-		hk=魔法少女小圓 開始的物語／永遠的物語 TV Edition
 579774	movie/159721	/8sL0IfRFuqJFUV2qLmQqjrSlz21.jpg		auto		o=ja ja=- zh=- en=-		
 579784	movie/455491	/iqN6f4VJGgNlDzoZGVyIe9LP0bB.jpg		auto		o=ja ja=- zh=- en=-		hk=漫畫 驢馬
@@ -21591,7 +21591,7 @@
 580421	movie/455496	/qCGbzTWNUl8SPbYIuHFZzCTIATv.jpg		auto		o=ja ja=- zh=- en=-		
 580439	movie/455491	/iqN6f4VJGgNlDzoZGVyIe9LP0bB.jpg		auto		o=ja ja=- zh=- en=-		hk=漫畫 驢馬
 580446	movie/1505643	/1Hu2A3seVdr1KsLcE8HTyxqIsc9.jpg	movie/1505643	auto		o=ja ja=- zh=- en=-		
-580465	tv/138058	/yz1eyYiGFE3QpvpKLxPJoswnmIA.jpg	tv/138058	auto	S1E1			
+580465	tv/138058	/yz1eyYiGFE3QpvpKLxPJoswnmIA.jpg	tv/138058	auto	S1E1	o=zh ja=- zh=- en=-		
 580466	movie/455491	/iqN6f4VJGgNlDzoZGVyIe9LP0bB.jpg		auto		o=ja ja=- zh=- en=-		hk=漫畫 驢馬
 580469	movie/491012	/taiFwczQj3qzW7rFb5ZfNmHV49s.jpg		auto		o=ja ja=- zh=- en=-		
 580473	tv/299134	/z53MYSiEOGvQ3tcD51I3Sb35Frx.jpg	tv/299134	auto	S1E1	o=ja ja=- zh=- en=/kp7C7h18o7lhfPgEVXEB2WuxDQk.png:1.995	19541	tw=女僕小姐的貪吃日常
@@ -21969,7 +21969,7 @@
 599769	movie/897349	/tb5vzfFVtrsXwvrvznjfQUpTDqh.jpg		auto		o=ja ja=- zh=- en=-		
 599774	movie/1118462	/bRivuJKSDeKMa5Ii7HHQNAp9rfC.jpg		auto		o=ja ja=- zh=- en=-		
 599893	tv/220542	/gffVOVZ2Y9cmVIZ26Gt9ByMGCYH.jpg	tv/220542	auto		o=ja ja=/9kEZc6mms3nJ3ODzdNpZprJfi1O.png:0.41 zh=/tjGfN2xAfSXJ4BX9pC2PQZEAVwb.png:4.762 en=/6JpmIe9cJcbG6hecyN6ml8AG6RC.png:1.782		tw=藥師少女的獨語
-599894	movie/1566920	/yOUg48i59CeX4Qd20ItYi8lTAW2.jpg	movie/1566920	auto				
+599894	movie/1566920	/yOUg48i59CeX4Qd20ItYi8lTAW2.jpg	movie/1566920	auto		o=ja ja=/xMOdeH7QsanQ0WCboo1JoC7OS2N.png:0.44 zh=- en=/f4gQGrMijpV6oEKL3xnJ5IXDOI5.png:1.469		tw=劇場版 藥師少女的獨語 亡妃的秘寶
 599896	movie/220670	/i35K7k6mBDDknU5VIXrcOKAtHyk.jpg		auto		o=ja ja=- zh=- en=-		
 599920	movie/1118417	/lT5yVlxVjY2ayUHtcoO5YjN77cO.jpg		auto		o=ja ja=- zh=- en=-		
 599949	movie/594619	/nZIfwnqkfCGov4363rWmXdx4MUV.jpg		auto		o=ja ja=- zh=- en=-		
@@ -22065,7 +22065,7 @@
 608761	tv/79579	/2dVNPTxZYOKHcH1BBKd7KEBvdZV.jpg	tv/79579	auto	S1E1	o=ar ja=- zh=- en=- ar=-		
 608842	movie/1564058	/5MBqVVijMPVfimKacXRkCaX90w.jpg	movie/1564058	auto		o=en ja=- zh=- en=/jlZVZLY6iWY3Nw7txy2eVc8YdmO.png:1.837		
 608961	tv/57775	/vuajwjep1FxphPhMEWKv4bfrCnf.jpg	tv/57775/season/0	auto		o=ja ja=/vnnKpbL5exAjnolnKMwxhOuwId4.png:5.93 zh=/og5MtwrD6iBA46wgJ1mhuXPT6x1.png:3.811 en=/mpnTd6A6UxhohCgLteU1EAHEfUN.png:5.621		tw=櫻桃小丸子
-609035	tv/306120	/j482mVdzU5aT93iJIaZYFSgKOQ0.jpg	tv/306120	auto		o=ja ja=/xyqR78107VXDDBJ06QHCpbCgwMa.png:2.279 zh=- en=-		
+609035	tv/306120	/m0aZswbptBViHwn5a76IcGj5ylj.jpg	tv/306120	auto		o=ja ja=/xyqR78107VXDDBJ06QHCpbCgwMa.png:2.279 zh=- en=-		
 609113	tv/327414	/1PN5sX1ihIuBnmG6YSsaU9oGl5S.jpg	tv/327414	auto	S1E1	o=en ja=/fMDclDUOkeqwtepy35LqPY4Y5Mi.png:1.586 zh=/oZl8DZaySkilRGSpAF1SLMo0E3F.png:1.354 en=/5Q7BbPh04LBg54ulpBj3NDBJ9vP.png:1.04		tw=星際猴傭兵
 609143	tv/117830	/zbaUXbBBLmGmHARAVurvUJbIEWt.jpg	tv/117830	auto	S2E1	o=en ja=/3AsksumwPrtH7ScF2l6xKfTrjNh.png:1.896 zh=/hlaN8kyXMnsCqYgTNdGzvAEInMm.png:1.515 en=/hofvkyeLjB6cUHt5yfvhs120krD.png:2.322		tw=古墓奇兵：蘿拉·卡芙特傳奇|hk=盜墓者羅拉：不朽傳奇
 609175	tv/306121	/dWhXUMlQuSoASikDLbUfKyPtGeB.jpg	tv/306121	auto	S1E1	o=ja ja=/9DmLfg1ERnSVyazgvXp6eJuAgQ4.png:2.106 zh=/6DQ5EJCSPqT1KB8F7fTIl0bZvWA.png:2.058 en=/wMLUsLHov4ci8vVDrLWt8IxsF1w.png:4.528	19728	tw=神之雫|hk=神之水滴
@@ -22429,7 +22429,7 @@
 624165	tv/296864	/fOKAbDFPn6Yq1sjOHI0hrgsXZ1M.jpg	tv/296864	auto		o=zh ja=- zh=- en=-		
 624170	movie/1599511	/jj4oMYhykkzlzsJb9CkuHta28fX.jpg		auto		o=no ja=- zh=- en=- no=-		
 624369	tv/283834	/dwlI7OtSlXUQUCAjynfgiqRsqh7.jpg	tv/283834	auto	S1E1	o=fr ja=- zh=- en=/30Id7mpWjMIGacvWA1AzkTEwVrU.png:2.451 fr=-		
-624401	tv/197876	/cuWm63EJX6zEG0LbEXxjNPUDjdx.jpg	tv/197876	auto				
+624401	tv/197876	/cuWm63EJX6zEG0LbEXxjNPUDjdx.jpg	tv/197876	auto		o=zh ja=- zh=- en=-		
 624453	movie/615432	/dYulsflSh0tuM3LQwgGXwcUa55D.jpg		auto		o=zh ja=- zh=- en=-		hk=青蛙王子歷險記
 624466	tv/1848	/gPLVnGRW1lXb8wBauIG41kQkoCX.jpg	tv/1848	auto	S5E1	o=it ja=- zh=/AlNA5Qx7I7FiJpThz5ihe7t7VXG.png:2.051 en=/ivbWJcKJCCLqYdV61aQX5Z6kj0s.png:1.781 it=-		hk=魔法俏佳人
 624587	movie/881297	/gR5ic006Pudge7TKmevugzTmKXS.jpg	movie/881297	auto		o=zh ja=- zh=- en=-		hk=奇妙王國之魔法奇緣
@@ -22646,7 +22646,7 @@
 631928	tv/324654	/7ez3hpZjXYr7McOHdRX2icS6u1x.jpg	tv/324654	auto	S1E1	o=ja ja=- zh=/8z1Uxm6xnCYIM8qa8nwUVrENf3W.png:1.061 en=-		
 631963	tv/316973	/v8dnBVnuINt8g1n0NvEADxZ3NXV.jpg	tv/316973	auto	S1E1	o=ja ja=/4cgkO3QVqg7nc0hIY4qQK5JVsqL.png:4.103 zh=- en=/xkknD81FXEIwnDG2aXEUEzehffN.png:4.592	19912	tw=蒲公英
 632061	tv/284880	/vrP1OcW30lspdyd2nAkLwgestGz.jpg	tv/284880	auto		o=ja ja=- zh=- en=-		hk=決鬥大師 LOST
-632076	tv/284496	/ggOsiSRSNZUlMszM8Od2IIPhpD1.jpg	tv/284496	auto				
+632076	tv/284496	/ggOsiSRSNZUlMszM8Od2IIPhpD1.jpg	tv/284496	auto		o=ja ja=/3YOGlREdOdhJ8LfEWnvDMjbHbHt.png:0.889 zh=- en=-		
 632220	movie/389785	/yWgOkibMwWsjZ0TpEbbpiBKpIWT.jpg	movie/389785	auto		o=ja ja=- zh=- en=-		
 632281	movie/25523	/qhL6H6UmYQw0k2DZPtb2hREpw36.jpg	movie/25523	auto		o=en ja=- zh=- en=/eRml2PrjwHq5HK5RWP9J0QiQEC4.png:2.36		hk=史瑞克 - 法爾奎德領主的鬼魂
 632283	movie/26840	/tcHdogyWBZktk2JtO3oIqdJ24bW.jpg	movie/26840	auto		o=en ja=- zh=- en=/jzJAni4OoGYcnfwJ6AcplYSTpDH.png:5.957		
@@ -23139,7 +23139,7 @@
 642676	tv/338092	/piPDzT1OE0bVPzWHuPQ6jXgwcUk.jpg	tv/338092	auto		o=zh ja=- zh=- en=-		
 642679	tv/337349	/1I6Ukt0HkU72R4u8RX95sgsp829.jpg	tv/337349	auto		o=zh ja=- zh=- en=-		
 642683	movie/345557	/xPMtSgaloXPHfSRgnFZFQ8p5hjf.jpg	movie/345557	auto		o=no ja=- zh=- en=- no=-		
-642684	movie/32933	/tRk4G5aUHsaVb3yGInbcI1VmkWd.jpg	movie/32933	auto		o=en ja=- zh=- en=-		
+642684	movie/32933	/tRk4G5aUHsaVb3yGInbcI1VmkWd.jpg	movie/32933	auto		o=en ja=- zh=- en=/jBreO33VxX9hOLB2RDZhcfgpYq1.png:1.333		
 642858	tv/129282	/3Dv5nwD0QS9x1ElcV26wo4H4qz2.jpg	tv/129282	auto	1-8:S1E1 360:S1E1	o=zh ja=- zh=- en=/7EW5ahjG0wkbeipg77pJvz93lQD.png:2.071		
 642929	movie/144603	/dgi69Ktf0JsiKX4lHtT3uQ4Q5sC.jpg	movie/144603	auto		o=ru ja=- zh=- en=- ru=-		
 642935	movie/1678066	/zSwlkDkFc7DOi2pnzQj1BICjdl6.jpg	movie/1678066	auto		o=ja ja=- zh=- en=-		
@@ -24144,7 +24144,7 @@
 688671	tv/43564	/9eWHrFIfgwSEsbh30SLezsmfBKb.jpg	tv/43564	auto	S1E5	o=ja ja=- zh=- en=/5T9ppMNboo12WWtOOL0AS2p69tk.png:1.661		hk=魔物獵人妖子
 688686	tv/43564	/9eWHrFIfgwSEsbh30SLezsmfBKb.jpg	tv/43564	auto	S1E6	o=ja ja=- zh=- en=/5T9ppMNboo12WWtOOL0AS2p69tk.png:1.661		hk=魔物獵人妖子
 688797	tv/338314	/e5SXx37xMXZMUrUaEVfB20s1Sr3.jpg	tv/338314	auto		o=ja ja=- zh=- en=-		
-688800	tv/345817	/b0it9p8FwmDKNgVPfGnisOOC5oG.jpg	tv/345817	auto				
+688800	tv/345817	/b0it9p8FwmDKNgVPfGnisOOC5oG.jpg	tv/345817	auto		o=ja ja=- zh=- en=-		
 688838	tv/219816	/n6uozB4OnJ571yjsgPFcDqqF3nL.jpg	tv/219816	auto	S4E1	o=ja ja=/uP3xHh6MFVQl5fO3aXFYT8H9Ml9.png:1.593 zh=- en=/2xFDLqU5ZHh419Yoq4leS5TuQ7I.png:3.187		hk=Fate/Grand Order 藤丸立香想不明白
 689050	tv/139060	/A2uy6wdgIghrUoX4NoE8dSMre4v.jpg	tv/139060	auto		o=ja ja=/oZiM37m7ztlxAX2bhlQzAibTsrT.png:1.895 zh=/7vsz3WZ0xw2XUXQzsWn3HfefJuQ.png:1.848 en=/mhgKQtkbDOjKsRqxU4km32vI1LW.png:3.791		tw=魔都精兵的奴隸
 689381	movie/20592	/fTJgV1BUHdLSPHGiqztLLTU2ObD.jpg	movie/20592	auto		o=en ja=- zh=- en=-		hk=麻辣女孩：罪犯檔案
@@ -24286,7 +24286,7 @@
 700374	tv/120155	/ocD60FGKpPLYAqPbaHgDof0nmxk.jpg	tv/120155	auto		o=ja ja=- zh=/ex6JKS0zpzljRxX45F8HodActfg.png:2.778 en=/3AgibVgHB5J2SgZLAaXd4Vr5aBv.png:5.177		tw=史上最強大魔王轉生為村民 A
 700381	movie/561147	/1pjHX8dUAqxeJtVhOnGbUxGZHI9.jpg	movie/561147	auto		o=es ja=- zh=- en=- es=-		hk=恐怖摩天輪
 700384	movie/1203983	/jOOyOVBCtEQ6qBlLuENQEWAh3rF.jpg	movie/1203983	auto		o=it ja=- zh=- en=- it=-		
-700399	tv/334591	/1cJI7A9ikkoW67xdSR1XDgScJzo.jpg	tv/334591	auto				
+700399	tv/334591	/1cJI7A9ikkoW67xdSR1XDgScJzo.jpg	tv/334591	auto		o=ja ja=- zh=- en=-		
 700581	tv/34209	/8aAmQA8Eacy5Qw0alHf8xeDyByT.jpg	tv/334705	auto		o=ja ja=- zh=- en=-		hk=螺絲俠
 700612	movie/1293461	/3ziHBm9NazFn7oP06zdzG8Y8ucG.jpg	movie/1293461	auto		o=en ja=/A3hR7nhJVsJFK6OnzC2j1oNPeDK.png:2.553 zh=/1uQ5Gq0kkHxOovFEYB1m1KvPExX.png:2.057 en=/j2HdWCj4hanwMAwQBuvFAZn9W6e.png:2.163		tw=唐老鴨D.I.Y.
 700623	tv/112442	/73Y7FV2Qf7rrE022vrCzoamQJFY.jpg	tv/112442	auto		o=en ja=- zh=/apUKRdg5HNI7G5FQU4VHK49JMeC.png:4.195 en=/gCx3SaShMeJEPkk5hd445RWxqu6.png:6.044		tw=寶貝垃圾車
@@ -24440,7 +24440,7 @@
 709683	movie/1788009	/sWih2n2mNAiL8FWdIG87zh7kR7O.jpg	movie/1788009	auto		o=zh ja=- zh=/iR8aPBoahkUNuPGBfzLfBy6ZDRi.png:1.431 en=-		
 709700	tv/279671	/x66lGmN7p7ezJu9P7OFz0j80uls.jpg	tv/279671	auto		o=en ja=- zh=- en=-		
 709810			movie/1477654	auto				
-709947	tv/345576	/2lWUZ037JLwrWO2ErIQTYKRjGoD.jpg	tv/345576	auto				
+709947	tv/345576	/2lWUZ037JLwrWO2ErIQTYKRjGoD.jpg	tv/345576	auto		o=ja ja=/my12zKuaIv6VJkZrbyThNIq0UIo.png:3.835 zh=- en=-		
 709952	tv/337410	/FdJvX3QjFmT4Vc5RM1H5f6B4dw.jpg	tv/337410	auto		o=ja ja=/6L8MumP4j24YghsQd0sbA5aRoeb.png:1 zh=- en=-		
 709980	movie/1766231	/hGMhM1CWcJ8czv8AQL3udCg1cIa.jpg		auto		o=ja ja=- zh=- en=-		
 709981			tv/227728	auto				
@@ -24899,44 +24899,44 @@
 737315	movie/1691538	/zztBXALX4JFMhkPZFvRfn1BewQ0.jpg	movie/1691538	auto		o=en ja=- zh=- en=-		
 737316	movie/1866031	/5tjugOHNlHX3JHew207GG044nsJ.jpg	movie/1866031	auto		o=en ja=- zh=- en=/1iXXHsUczvQ4e2MqS4G5MJqYR6m.png:5.492		
 737317	movie/1595124	/g1bEboMx1a8JCg1jXeDCh24RtgW.jpg		auto		o=en ja=/dMKseFIpOO4UB4WvsNlcpCtWCKn.png:2.879 zh=/ve52FL6sxnHBktOydOZ2UiBL9YV.png:2.727 en=/jvyG7hSjMWGRJ7QVKVHKXaKyKvj.png:2.243		tw=童話繼姊妹
-737425	movie/1866899	/7K51Y4LgiPiD3VO0DQMA1igyEPg.jpg	movie/1866899	auto				
+737425	movie/1866899	/7K51Y4LgiPiD3VO0DQMA1igyEPg.jpg	movie/1866899	auto		o=en ja=- zh=- en=/7bgT41yca9yfFyuDkD5Nh0UClEM.png:2.425		
 737504	movie/682485	/aisYAJivQOTbBPkXWGiyJdaXRKz.jpg		auto		o=de ja=- zh=- en=- de=-		
 737663	movie/439059	/hZgdcFhzlI4UZqkPezo3K88oCPY.jpg	movie/439059	auto		o=en ja=- zh=- en=/6pTJxBX195f1kgX9JVG5JXOhZyE.png:4.986		hk=洛可的摩登生活：靜電吸附
 737669	tv/657	/f0ILH7zFjiE4aC6Kyu5i8uQOEY9.jpg	tv/657	auto		o=en ja=- zh=- en=/9TYHxVnykjjT4B2OMEus9LhJYgn.png:1.382		
 737710	tv/288211	/yrGxuIk2QAunjGb4pO3kHsp10Ra.jpg		auto		o=ja ja=- zh=- en=-		
 737711	tv/269140	/eZDEWwNUR20YZLQxgByzTveWzsr.jpg	tv/269140	auto		o=ja ja=- zh=- en=-		
 737712	movie/1159319	/laAGAH3ljKELpUllZRXiOulTKAp.jpg	movie/1159319	auto		o=ja ja=- zh=- en=-		
-737761	movie/1151265	/389wYUs5IbMRubAPbrJpj21Ftgb.jpg	movie/1151265	auto				
-737882	movie/1715686	/2VWwc7jnjy6jQcmg0ALEWba8zkd.jpg	movie/1715686	auto				
-737897	tv/345360	/bvUddzwyPzUKFHg5G5XfN9E9qLr.jpg	tv/345360	auto				
-737915	tv/321109	/labHeM2SKq1LpFqETuLzfFHeMMT.jpg	tv/321109	auto				
-738014	tv/345728	/6CcUOwwNlSGWPkrJVczyCBB563T.jpg	tv/345728	auto				
-738121	movie/169314	/9gtZvgMs1bmaUDJ0ITpO6i0g7ZE.jpg	movie/169314	auto				
-738126	movie/1874740	/4dHHeUtOzc07A9cKVPu7BDdhZtM.jpg		auto				
-738199	tv/345416	/m2kmzpLsF8KArKrem9v3v2FiNY9.jpg	tv/345416	auto	0:S0E1 1-8:S1E1			
-738219	tv/345408	/n9shbr8dLGA20BTrUD0k8oVqVEL.jpg	tv/345408	auto				
+737761	movie/1151265	/389wYUs5IbMRubAPbrJpj21Ftgb.jpg	movie/1151265	auto		o=fr ja=- zh=- en=/mQcrmqFURSH2Zpzgo5V3LqMMSXr.png:4.128 fr=/gtbgGWnv4ZGJJoaiqzOGBXXUDZN.png:1.731		tw=雲中女孩
+737882	movie/1715686	/2VWwc7jnjy6jQcmg0ALEWba8zkd.jpg	movie/1715686	auto		o=en ja=- zh=- en=/rX3Z8gReGSn4nrDqhbVBczpOm3o.png:1.827		
+737897	tv/345360	/bvUddzwyPzUKFHg5G5XfN9E9qLr.jpg	tv/345360	auto		o=ja ja=/wiTzGAF2jYlILPDf2l8hcBH4Ia1.png:1.539 zh=- en=-		
+737915	tv/321109	/labHeM2SKq1LpFqETuLzfFHeMMT.jpg	tv/321109	auto		o=en ja=- zh=- en=-		
+738014	tv/345728	/6CcUOwwNlSGWPkrJVczyCBB563T.jpg	tv/345728	auto		o=ja ja=- zh=- en=-		
+738121	movie/169314	/9gtZvgMs1bmaUDJ0ITpO6i0g7ZE.jpg	movie/169314	auto		o=en ja=- zh=- en=-		hk=死路尋死
+738126	movie/1874740	/4dHHeUtOzc07A9cKVPu7BDdhZtM.jpg		auto		o=fr ja=- zh=- en=- fr=-		
+738199	tv/345416	/m2kmzpLsF8KArKrem9v3v2FiNY9.jpg	tv/345416	auto	0:S0E1 1-8:S1E1	o=ja ja=- zh=- en=-		
+738219	tv/345408	/n9shbr8dLGA20BTrUD0k8oVqVEL.jpg	tv/345408	auto		o=en ja=- zh=- en=/zUXRCADAltEsYoi9zsD7kYP53xy.png:2.481		
 738221	tv/65967	/wgcSv3mNc0boD0hBRtkCWMctTwE.jpg	tv/65967	auto	S1E1	o=ja ja=- zh=- en=-		tw=地球守護靈
 738265	tv/65967	/wgcSv3mNc0boD0hBRtkCWMctTwE.jpg		auto		o=ja ja=- zh=- en=-		tw=地球守護靈
-738318	movie/1034660	/ndjscWldevWlzMShvQW1PvmbMWw.jpg	tv/345481	auto				
+738318	movie/1034660	/ndjscWldevWlzMShvQW1PvmbMWw.jpg	tv/345481	auto		o=ja ja=/3T8sWPuJTacgRgtn2VEdb72ujcF.png:8.738 zh=- en=-		tw=黑夜遊行
 738374	tv/56559	/gtwdI7qHNrrLe5R7nWnoDgrbEbV.jpg	tv/56559	auto	1:S18E1	o=ja ja=/ylc6IFyEII7VailY0dsOGMmK6zH.png:2.919 zh=- en=/tui9hjWT9ug68HrYjUSU8YlynjO.png:4.319		tw=闇芝居
-738415	movie/1392796	/v8tpkxm7AhLu69eaZKJLsNaSL5.jpg	movie/1392796	auto				
-738416	movie/1274214	/AkNQCE7FijTFmneDVLCYpN9aMJ0.jpg	movie/1274214	auto				
-738417	movie/1545652	/A0HMJuOEjn5MwlcsKqrGDNAhJSK.jpg	movie/1545652	auto				
-738475	tv/345507	/eAzb3JDsxUzkI2kfTLktfyHfBqo.jpg	tv/345507	auto				
+738415	movie/1392796	/v8tpkxm7AhLu69eaZKJLsNaSL5.jpg	movie/1392796	auto		o=en ja=/9vOAyClmx0f7pQr4polx1MR08Fi.png:1.475 zh=/w8PGB5tsO3dP6650jA87D5fsAip.png:1.474 en=/hvHArG4NBuEyJzkyzmpOUQGXm9x.png:1.475		tw=葛瑞的囧日記4：老爸別逼我|hk=孱仔歷險記4：虎爸的最後通牒
+738416	movie/1274214	/AkNQCE7FijTFmneDVLCYpN9aMJ0.jpg	movie/1274214	auto		o=ms ja=- zh=- en=/mrVmDIeOj6r6GrBASq2XFfpXffw.png:3.486 ms=-		
+738417	movie/1545652	/A0HMJuOEjn5MwlcsKqrGDNAhJSK.jpg	movie/1545652	auto		o=sv ja=- zh=- en=- sv=/bnM362EBUT70sQz2KoA55SinqFw.png:2.104		
+738475	tv/345507	/eAzb3JDsxUzkI2kfTLktfyHfBqo.jpg	tv/345507	auto		o=zh ja=- zh=- en=-		
 738552	tv/324301	/ecYulqPoYRFyttKyxaTpSEqDUbo.jpg	tv/324301	auto		o=ja ja=- zh=- en=-		
-738711	tv/345543	/ka0xRjt57HmjJT1Jwzgg8lVUoGa.jpg	tv/345543	auto				
-738788	tv/228671	/6glZXqH8NgUU8JstpzgWuHRXZk0.jpg	tv/228671	auto				
-738791	tv/308517	/yXnZ9srWOVEeFqyxKZ3dtb6FeWS.jpg	tv/308517	auto				
-738794	tv/257724	/e7lAmzEjBlHQAotmsTeiOmSJLjz.jpg	tv/257724	auto				
-738798	tv/201478	/69ZmzcyVbq55iC8ZHTxw2VDeQtc.jpg	tv/201478	auto	S1E1			
-738799	tv/201478	/69ZmzcyVbq55iC8ZHTxw2VDeQtc.jpg	tv/201478	auto	S2E1			
-738801	tv/201478	/69ZmzcyVbq55iC8ZHTxw2VDeQtc.jpg	tv/201478	auto	7:S2E2			
-738805	movie/1817736	/sqkwlQgZnrCI99I4wFFphhI0CY4.jpg	movie/1817736	auto				
-738925	movie/21386	/o3oABlOEsXSJUs37Bx15Kn7MMXp.jpg	movie/21386	auto				
-739145	movie/620138	/noR6v8Iz6TFKgaVHdViyx8vDpkf.jpg	movie/620138	auto				
-739153	tv/1402	/rAOjnEFTuNysY7bot8zonhImGMh.jpg	tv/1402	auto				
-739157	movie/952217	/9Jp4SHfB2aMFfzsXO8T4vlcpvoP.jpg	movie/952217	auto				
-739158	movie/349045	/hnKwwwz9Woag1B85VBLswjQH1is.jpg	movie/349045	auto				
-739159	movie/48741	/5MrL4OXCh4VOgn9LaJSn3bdlTI8.jpg	movie/48741	auto				
-739160	movie/60823	/7qbJMh9RcO0LL4cF33VoCKZePOC.jpg	movie/60823	auto				
-739163	movie/113736	/oRzudy8spgqzw2V9rATaaDRnHdJ.jpg	movie/113736	auto				
+738711	tv/345543	/ka0xRjt57HmjJT1Jwzgg8lVUoGa.jpg	tv/345543	auto		o=ja ja=- zh=- en=-		
+738788	tv/228671	/6glZXqH8NgUU8JstpzgWuHRXZk0.jpg	tv/228671	auto		o=en ja=- zh=- en=/r0dRg9IFOHOy2CnzknZoWzljOX9.png:2.516		
+738791	tv/308517	/yXnZ9srWOVEeFqyxKZ3dtb6FeWS.jpg	tv/308517	auto		o=en ja=- zh=- en=-		
+738794	tv/257724	/e7lAmzEjBlHQAotmsTeiOmSJLjz.jpg	tv/257724	auto		o=en ja=- zh=- en=/eaqRL0Fe5z4cI9mtvFgJr1tsZMX.png:2.42		
+738798	tv/201478	/69ZmzcyVbq55iC8ZHTxw2VDeQtc.jpg	tv/201478	auto	S1E1	o=en ja=/oRv2Zhg6jDXCBoAwlcIAnhdRzbZ.png:1.658 zh=/yp0a7wvuVHHfA7CtntWomchl5br.png:1.748 en=/3GQm9HGYQppFafAGbSgQXD8NtvS.png:1.881		tw=超級小貓戰隊
+738799	tv/201478	/69ZmzcyVbq55iC8ZHTxw2VDeQtc.jpg	tv/201478	auto	S2E1	o=en ja=/oRv2Zhg6jDXCBoAwlcIAnhdRzbZ.png:1.658 zh=/yp0a7wvuVHHfA7CtntWomchl5br.png:1.748 en=/3GQm9HGYQppFafAGbSgQXD8NtvS.png:1.881		tw=超級小貓戰隊
+738801	tv/201478	/69ZmzcyVbq55iC8ZHTxw2VDeQtc.jpg	tv/201478	auto	7:S2E2	o=en ja=/oRv2Zhg6jDXCBoAwlcIAnhdRzbZ.png:1.658 zh=/yp0a7wvuVHHfA7CtntWomchl5br.png:1.748 en=/3GQm9HGYQppFafAGbSgQXD8NtvS.png:1.881		tw=超級小貓戰隊
+738805	movie/1817736	/sqkwlQgZnrCI99I4wFFphhI0CY4.jpg	movie/1817736	auto		o=en ja=- zh=- en=/cAqzyxd8OeROrDUHKJK2nRd7kTy.png:2.878		
+738925	movie/21386	/o3oABlOEsXSJUs37Bx15Kn7MMXp.jpg	movie/21386	auto		o=en ja=- zh=- en=-		
+739145	movie/620138	/noR6v8Iz6TFKgaVHdViyx8vDpkf.jpg	movie/620138	auto		o=en ja=- zh=- en=-		
+739153	tv/1402	/rAOjnEFTuNysY7bot8zonhImGMh.jpg	tv/1402	auto		o=en ja=/vGwskDqAZ1EoZjqDYElmQnCjtVF.png:7.423 zh=/xKxgbt8EMMBv3YrVJZhujpZFOyU.png:4.085 en=/7CIJHjFz2fh4bo6kg1gfE51oENa.png:4.45		tw=陰屍路|hk=行屍
+739157	movie/952217	/9Jp4SHfB2aMFfzsXO8T4vlcpvoP.jpg	movie/952217	auto		o=en ja=- zh=- en=/qvBYz1cMfto6Z36XQu0YFSPa3Ei.png:2.223		tw=崔弟國王
+739158	movie/349045	/hnKwwwz9Woag1B85VBLswjQH1is.jpg	movie/349045	auto		o=en ja=- zh=- en=/q8aKTJbeeevKxWIInYG0wJdKbhp.png:2.586		tw=樂一通神奇香水
+739159	movie/48741	/5MrL4OXCh4VOgn9LaJSn3bdlTI8.jpg	movie/48741	auto		o=en ja=- zh=- en=/hZvAO4j5uvcn1wxLD4Q98my3qKR.png:3.764		hk=怕飛
+739160	movie/60823	/7qbJMh9RcO0LL4cF33VoCKZePOC.jpg	movie/60823	auto		o=en ja=- zh=- en=-		
+739163	movie/113736	/oRzudy8spgqzw2V9rATaaDRnHdJ.jpg	movie/113736	auto		o=en ja=- zh=- en=-		
