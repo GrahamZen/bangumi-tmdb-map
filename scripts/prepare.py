@@ -19,6 +19,11 @@ import zipfile
 from common import ANIME, PLATFORMS, gone_refs, load_logos, load_overrides, load_state, parse_infobox, popularity
 
 EPISODE_CAP = 3000  # 与 app 取分集的上限一致 (EpisodeService.MAX_EPISODES)
+# app 的分集列表 (详情页、hero 对剧照用的就是它) 只有这几种 Bangumi 分集类型: 本篇 0、特别篇 1.
+# GetEpisodeTypeFiltersUseCaseImpl 默认只给 MainStory / SP / OVA / OAD, Bangumi 的类型只映射得出前两种;
+# 「其他」(6) 在 app 里没有类型, 按类型筛选时也不在内. OP / ED / 预告 / MAD 交给匹配器会和 app 对出不同的结果:
+# 全季同一天上线的作品按「当天第几集」对位, 它们占掉位置, 正片整体后移.
+APP_EPISODE_TYPES = {0, 1}
 HASH_KEYS = {"别名", "上映年度", "上映日期", "其他上映日期", "其他上映年度", "放送开始"}
 
 
@@ -36,6 +41,14 @@ def input_hash(subject, infobox, episodes, today):
         ensure_ascii=False, sort_keys=True,
     )
     return hashlib.sha1(payload.encode("utf-8")).hexdigest()[:12]
+
+
+def app_episodes(raw):
+    """一个条目交给匹配器的分集: 只留 app 列得出来的类型 (见 APP_EPISODE_TYPES), 按 (类型, 集号, id) 排, 至多 EPISODE_CAP 集.
+
+    raw 是 (type, sort, id, name, airdate, name_cn) 元组的列表."""
+    return [{"id": eid, "type": etype, "sort": esort, "name": name, "nameCN": name_cn, "airdate": airdate}
+            for etype, esort, eid, name, airdate, name_cn in sorted(raw) if etype in APP_EPISODE_TYPES][:EPISODE_CAP]
 
 
 def days_between(a, b):
@@ -146,8 +159,7 @@ def main():
     candidates = []
     for sid, s in subjects.items():
         infobox = parse_infobox(s.get("infobox") or "")
-        eps = [{"id": eid, "type": etype, "sort": esort, "name": name, "nameCN": name_cn, "airdate": airdate}
-               for etype, esort, eid, name, airdate, name_cn in sorted(episodes.get(sid, []))][:EPISODE_CAP]
+        eps = app_episodes(episodes.get(sid, []))
         h = input_hash(s, infobox, eps, args.today)
         if sid in manual:
             continue

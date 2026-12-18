@@ -370,9 +370,10 @@ class BgmTmdbMapRunner {
     )
 
     /**
-     * 与 app 看到的分集列表逐字段一致: 字段照 `BangumiEpisode.toEntity` → `toEpisodeInfo` 的转换
-     * (集号经数据库存取一次: 存的是 `EpisodeSort.toString()`, 读回来再解析), 顺序照
-     * `EpisodeCollectionDao.filterBySubjectId` 的 `ORDER BY sortNumber ASC, sort ASC`.
+     * 与 app 看到的分集列表逐字段一致: 有哪些集由 prepare.py 按 app 列出的类型筛好 (只有本篇与特别篇),
+     * 字段照 `BangumiEpisode.toEntity` → `toEpisodeInfo` 的转换 (集号经数据库存取一次:
+     * 存的是 `EpisodeSort.toString()`, 读回来再解析), 顺序照 `EpisodeCollectionDao.filterBySubjectId`
+     * 的 `ORDER BY sortNumber ASC, sort ASC`.
      */
     private fun Job.episodeInfos(): List<EpisodeCollectionInfo> = episodes
         .map { e ->

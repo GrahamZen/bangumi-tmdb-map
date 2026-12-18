@@ -25,11 +25,11 @@ https://raw.githubusercontent.com/GrahamZen/bangumi-tmdb-map/main/map/bgm-tmdb.t
 | `anidb` | AniDB 条目 id，来自 [bangumi-data](https://github.com/bangumi-data/bangumi-data)；空表示 bangumi-data 没登 | `19242` |
 | `names` | 港台译名 (见下)；空表示 TMDB 上没有，或还没查 | `tw=SPY×FAMILY 間諜家家酒` |
 
-`episodes` 是空格分隔的几段，按离线用客户端同一套规则对出来的结果写：
+`episodes` 是空格分隔的几段，按离线用客户端同一套规则对出来的结果写。参与对位的分集与客户端的分集列表相同：只有本篇和特别篇，OP / ED / 预告 / MAD / 其他不列。
 
 - `S3E1`：本篇按集号从小到大，第 k 集对第 3 季第 1+k 集 (最常见，只写起点，之后新播的集照此往下接)；
 - `1-12:S3E1` / `7:S3E8`：本篇集号 1–12 对 S3E1–E12；单集只写一个集号；
-- `SP1-2:S0E5` / `SP12.1:S0E7`：其他类型带前缀 (SP / OP / ED / PV / MAD，没有类型的写 O)；Bangumi 夹在两集之间的特别篇集号 (如 12.1) 照原文写；
+- `SP1-2:S0E5` / `SP12.1:S0E7`：特别篇带前缀 SP；Bangumi 夹在两集之间的特别篇集号 (如 12.1) 照原文写。客户端的解析也认 OP / ED / PV / MAD / O 这几个前缀；
 - 没写到的集 = 没对上。有了它，客户端只需取这几季的数据，不用逐季全拉、再按日期和集名对。
 
 `logos` 是空格分隔的几段：`o=ja` 是 `backdrop` 那个 TMDB 条目的原语言；`ja=/a.png:2.383` 是这种语言用的 logo (路径拼在 `https://image.tmdb.org/t/p/w500` 之类的尺寸前缀后面) 与它的宽高比 (宽 / 高)，`-` 是这种语言没有合适的 logo、显示文字标题。每个条目都有日、中、英与原语言这几种；某种语言整段没写就是还没查。`backdrop` 那个 TMDB 条目已经被 TMDB 删掉 (开播前建的重复条目常被删或并进别的条目) 的，这一格写成 `o=ja ja=- zh=- en=-`，客户端显示文字标题、不再去 TMDB 取，等这一行重新匹配到别的条目。
