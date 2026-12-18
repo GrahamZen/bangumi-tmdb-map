@@ -5,20 +5,20 @@
   "matcher": "88226bd1b16f0b76b91ed714408bbc16fd76006d",
   "anime": 31656,
   "checked": 31656,
-  "entries": 24941,
+  "entries": 24946,
   "manual": 21,
   "logo_manual": 29,
   "anidb": 8005,
   "names": 16677,
   "bangumi_data": "0.3.240",
-  "hit": 24932,
-  "miss": 6724,
+  "hit": 24937,
+  "miss": 6719,
   "err": 0,
   "last_run": {
-    "processed": 11,
-    "hit": 11,
-    "miss": 0,
+    "processed": 2681,
+    "hit": 374,
+    "miss": 2307,
     "err": 0,
-    "tmdb_requests": 95
+    "tmdb_requests": 24080
   }
 }
