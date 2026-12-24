@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-23",
+  "generated": "2026-12-24",
   "overrides_applied": "2026-12-24",
   "bangumi_dump": "dump-2026-12-22.210341Z.zip",
-  "matcher": "aa6c74f4fb495a5b960ad21c55ca5d9e4c0a3250",
+  "matcher": "bcb0a1c07b826c840d8ea248d90a67d32c145102",
   "anime": 31699,
   "checked": 31699,
   "entries": 24986,
@@ -15,10 +15,10 @@
   "miss": 6722,
   "err": 0,
   "last_run": {
-    "processed": 436,
-    "hit": 217,
-    "miss": 219,
+    "processed": 11,
+    "hit": 11,
+    "miss": 0,
     "err": 0,
-    "tmdb_requests": 4605
+    "tmdb_requests": 85
   }
 }
