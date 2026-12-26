@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-25",
+  "generated": "2026-12-26",
   "overrides_applied": "2026-12-26",
   "bangumi_dump": "dump-2026-12-22.210341Z.zip",
   "matcher": "42dcdddbd049800ba1b20610c45f8e78e871c658",
@@ -15,10 +15,10 @@
   "miss": 6629,
   "err": 0,
   "last_run": {
-    "processed": 6193,
-    "hit": 114,
-    "miss": 6079,
+    "processed": 19,
+    "hit": 18,
+    "miss": 1,
     "err": 0,
-    "tmdb_requests": 63178
+    "tmdb_requests": 191
   }
 }
