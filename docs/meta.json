@@ -15,10 +15,10 @@
   "miss": 6629,
   "err": 0,
   "last_run": {
-    "processed": 8,
-    "hit": 5,
-    "miss": 3,
+    "processed": 41,
+    "hit": 41,
+    "miss": 0,
     "err": 0,
-    "tmdb_requests": 90
+    "tmdb_requests": 479
   }
 }
