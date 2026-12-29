@@ -117,6 +117,7 @@ app 里该用的那张不在候选里时 (多是 TMDB 接口不列的 SVG 格式
   - 新条目、Bangumi 侧信息变了（名字、别名、日期、分集）、上次请求失败的，排在前面；
   - 没匹配到的：近一年半的条目每周重查（新番开播前后 TMDB 常常还没收录），更老的每季度重查；
   - 匹配到的：每 4 到 5 个月重验一次（TMDB 的 API 条款要求缓存不超过 6 个月）；背景图条目在 TMDB 上已经没了的（`logos` 工作流查到，见上）当天重新匹配；
+  - 匹配到的，但近 30 天播出的本篇里有集还没对上 TMDB：每天重查，直到对上（TMDB 常常在播出后才登那一集，而完结的最后一集播完后 Bangumi 侧不会再变）；
   - 有人工修正的：不查。
 - 有 TMDB 请求失败的条目不改表，旧结果照用，下一轮重跑。
 - **AniDB 条目 id**：取自 [bangumi-data](https://github.com/bangumi-data/bangumi-data) (CC BY 4.0) 每个番组登的 bangumi 与 anidb 编号 (`scripts/anidb.py`)；同一个 Bangumi 条目登了几个不同 AniDB 条目的不写。

@@ -13,6 +13,7 @@ import hashlib
 import io
 import json
 import os
+import re
 import sys
 import zipfile
 
@@ -24,6 +25,9 @@ EPISODE_CAP = 3000  # 与 app 取分集的上限一致 (EpisodeService.MAX_EPISO
 # 「其他」(6) 在 app 里没有类型, 按类型筛选时也不在内. OP / ED / 预告 / MAD 交给匹配器会和 app 对出不同的结果:
 # 全季同一天上线的作品按「当天第几集」对位, 它们占掉位置, 正片整体后移.
 APP_EPISODE_TYPES = {0, 1}
+RECENT_EPISODE_DAYS = 30  # 播出多少天内的集还没对上 TMDB 就每天重跑
+CONTINUATION_RE = re.compile(r"^S\d+E\d+$")
+MAIN_TOKEN_RE = re.compile(r"^(\d+(?:\.\d+)?)(?:-(\d+))?:S\d+E\d+$")
 HASH_KEYS = {"别名", "上映年度", "上映日期", "其他上映日期", "其他上映年度", "放送开始"}
 
 
@@ -55,8 +59,39 @@ def days_between(a, b):
     return (datetime.date.fromisoformat(b) - datetime.date.fromisoformat(a)).days
 
 
-def due_bucket(state_row, new_hash, subject_date, today, subject_id):
-    """返回优先级 (越小越先), 不到期返回 None."""
+def episode_specs(map_path) -> dict:
+    """对应表里自动匹配、有逐集编码的条目 → 编码. 没有编码的由 app 自己按日期对集, 不用管."""
+    result = {}
+    if not os.path.isfile(map_path):
+        return result
+    with open(map_path, encoding="utf-8") as f:
+        for line in f:
+            cols = line.rstrip("\n").split("\t")
+            if len(cols) > 5 and cols[0].isdigit() and cols[4] == "auto" and cols[5]:
+                result[int(cols[0])] = cols[5]
+    return result
+
+
+def has_unmapped_recent_episode(spec, episodes, today) -> bool:
+    """最近 RECENT_EPISODE_DAYS 天播出的本篇里, 有没有逐集编码 (写法见 runner 的 encodeEpisodeMap) 没写到的.
+
+    匹配多半在播出当天就跑, 那时 TMDB 常常还没登这一集; 之后 Bangumi 这边不再变 (完结的最后一集、一次放出很多集的),
+    只看指纹就等不到重跑. 编码是一对一接续 (`S3E1`) 时后面的集都算写到了.
+    """
+    covered = set()
+    for token in spec.split():
+        if CONTINUATION_RE.match(token):
+            return False
+        m = MAIN_TOKEN_RE.match(token)
+        if m:
+            first, last = m.groups()
+            covered.update([float(first)] if last is None else map(float, range(int(first), int(last) + 1)))
+    since = (datetime.date.fromisoformat(today) - datetime.timedelta(days=RECENT_EPISODE_DAYS)).isoformat()
+    return any(e["type"] == 0 and since <= e["airdate"] <= today and e["sort"] not in covered for e in episodes)
+
+
+def due_bucket(state_row, new_hash, subject_date, today, subject_id, unmapped=False):
+    """返回优先级 (越小越先), 不到期返回 None. unmapped 见 [has_unmapped_recent_episode]."""
     if state_row is None:
         return 0
     # status 为 manual 却走到这里 = 人工修正刚被撤掉, 按输入变了重跑
@@ -65,12 +100,14 @@ def due_bucket(state_row, new_hash, subject_date, today, subject_id):
     since = days_between(state_row["checked"], today)
     status = state_row["status"]
     if status == "err":
-        return 2 if state_row["fails"] < 3 or since >= 28 else None
+        return 3 if state_row["fails"] < 3 or since >= 28 else None
     if status == "miss":
         recent = not subject_date or days_between(subject_date, today) <= 548
-        return 3 if since >= (7 if recent else 91) else None
+        return 4 if since >= (7 if recent else 91) else None
+    if unmapped:
+        return 2
     # hit: TMDB 条款要求缓存不超过 6 个月; 按 id 错开, 免得同一周集中重验
-    return 4 if since >= 120 + subject_id % 45 else None
+    return 5 if since >= 120 + subject_id % 45 else None
 
 
 def outdated_records(site):
@@ -131,6 +168,7 @@ def main():
     manual = set(load_overrides(args.overrides)[0])
     outdated = outdated_records(args.site)
     gone = gone_backdrop_subjects(args.map, load_logos(args.logos), state)
+    specs = episode_specs(args.map)
     if gone:
         print(f"背景图条目在 TMDB 上已经没了, 重新匹配: {len(gone)} 条")
     subjects = {}
@@ -172,7 +210,8 @@ def main():
         elif sid in outdated or sid in gone:
             bucket = 1
         else:
-            bucket = due_bucket(state.get(sid), h, s.get("date") or "", args.today, sid)
+            unmapped = sid in specs and has_unmapped_recent_episode(specs[sid], eps, args.today)
+            bucket = due_bucket(state.get(sid), h, s.get("date") or "", args.today, sid, unmapped)
             if bucket is None:
                 continue
         candidates.append((bucket, -popularity(s), sid, infobox, eps, h))
@@ -205,7 +244,7 @@ def main():
             f.write(json.dumps({"id": sid, "name": s["name"], "nameCN": s["name_cn"], "date": s.get("date") or "",
                                 "nsfw": bool(s.get("nsfw")), "infobox": infobox, "episodes": eps, "hash": h},
                                ensure_ascii=False) + "\n")
-    names = {0: "new", 1: "changed", 2: "retry_error", 3: "retry_miss", 4: "reverify"}
+    names = {0: "new", 1: "changed", 2: "unmapped_episode", 3: "retry_error", 4: "retry_miss", 5: "reverify"}
     plan = {"today": args.today, "anime": len(subjects), "jobs": len(candidates),
             "by_reason": {names[b]: n for b, n in sorted(buckets.items())}}
     with open(f"{args.work}/plan.json", "w", encoding="utf-8") as f:
