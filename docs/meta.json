@@ -1,6 +1,6 @@
 {
   "generated": "2026-12-31",
-  "overrides_applied": "2026-12-31",
+  "overrides_applied": "2027-01-01",
   "bangumi_dump": "dump-2026-12-29.210402Z.zip",
   "matcher": "42dcdddbd049800ba1b20610c45f8e78e871c658",
   "anime": 31726,
@@ -9,7 +9,7 @@
   "manual": 21,
   "logo_manual": 30,
   "anidb": 8094,
-  "names": 16734,
+  "names": 16736,
   "bangumi_data": "0.3.242",
   "hit": 25097,
   "miss": 6629,
